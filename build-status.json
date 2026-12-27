@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "status": "blocked",
-  "officialTag": "v0.10.9",
-  "customVersion": "0.10.9",
-  "releaseTag": null,
+  "status": "ok",
+  "officialTag": "v0.10.8",
+  "customVersion": "0.10.8",
+  "releaseTag": "v0.10.8",
   "attempt": 1,
-  "builtAt": null,
-  "failedAt": "2026-12-27T20:20:38Z",
-  "reason": "official-tag-unavailable",
+  "builtAt": "2026-12-27T20:48:03Z",
+  "failedAt": null,
+  "reason": null,
   "conflictFiles": [],
-  "logUrl": "https://github.com/qzb-dev/workbuddy-shift-custom/actions/runs/52165731062",
-  "issueUrl": "https://github.com/qzb-dev/workbuddy-shift-custom/issues/1"
+  "logUrl": "https://github.com/qzb-dev/workbuddy-shift-custom/actions/runs/52166636712",
+  "issueUrl": null
 }
