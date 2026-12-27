@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "status": "none",
+  "officialTag": "",
+  "customVersion": "",
+  "releaseTag": null,
+  "attempt": 0,
+  "builtAt": null,
+  "failedAt": null,
+  "reason": null,
+  "conflictFiles": [],
+  "logUrl": null,
+  "issueUrl": null
+}
