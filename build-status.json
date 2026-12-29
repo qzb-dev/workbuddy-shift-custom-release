@@ -1,19 +1,16 @@
 {
   "schema": 1,
-  "status": "blocked",
+  "status": "ok",
   "officialTag": "v0.10.9",
   "customVersion": "0.10.9+r1",
   "customRevision": 1,
-  "featuresSha": "a84e572154951e5140b83a51c522b099c867b733",
-  "releaseTag": null,
-  "attempt": 1,
-  "builtAt": null,
-  "failedAt": "2026-12-28T22:43:31Z",
-  "reason": "cherry-pick-conflict",
-  "conflictFiles": [
-    "crates/wb-shift-core/src/modules/session_groups/sync.rs",
-    "src/components/switch-account-dialog/result-notice.ts"
-  ],
-  "logUrl": "https://github.com/qzb-dev/workbuddy-shift-custom/actions/runs/52401293652",
-  "issueUrl": "https://github.com/qzb-dev/workbuddy-shift-custom/issues/2"
+  "featuresSha": "5ce7e8c1f79e2bc0c72ada20484dda5eaaff6399",
+  "releaseTag": "v0.10.9",
+  "attempt": 2,
+  "builtAt": "2026-12-29T02:27:00Z",
+  "failedAt": null,
+  "reason": null,
+  "conflictFiles": [],
+  "logUrl": "https://github.com/qzb-dev/workbuddy-shift-custom/actions/runs/52430460089",
+  "issueUrl": null
 }
